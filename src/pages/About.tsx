@@ -10,7 +10,8 @@ const About = () => {
     { name: "Srijith Chetla", role: "Team Leader" },
     { name: "Avisa Abhiram", role: "Member" },
     { name: "D. Sudeep Goud", role: "Member" },
-    { name: "P. Akshaya", role: "Member" }
+    { name: "P. Akshaya", role: "Member" },
+    { name: "Uday Chityala", role: "Member" }
   ];
 
   return (
